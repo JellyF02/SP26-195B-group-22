@@ -69,6 +69,8 @@ The project poster provides a full overview of the hardware design, circuit theo
 
 [Download PDF version](docs/deliverables/U32%20Hardware%20Neural%20Network.pdf)
 
+The poster describes the six-neuron breadboard network playing Pong. The team later got six PCBs working as a network, and that version played Pong too.
+
 ---
 
 ## Prerequisites
@@ -94,7 +96,7 @@ Three physical builds were produced over the course of the project. The Breadboa
 |------------------|----------------------|---------|-------------------------------------------------------------------------|
 | Breadboard Big   | Full-size breadboard | Up to 6 | Initial large-scale prototype                                           |
 | Breadboard Small | Half-size breadboard | Up to 6 | Compact verification build                                              |
-| PCB (V2)         | Custom KiCad PCB     | Up to 6 | Same circuit as the breadboard builds |
+| PCB (V2)         | Custom 4-layer PCB   | Up to 6 | Same circuit as the breadboard builds. Designed in Altium, revised in KiCad |
 
 | Breadboard Big                                                                              | Breadboard Small vs. PCB                                                                                              |
 |---------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
@@ -131,6 +133,8 @@ Source files: [`hardware/schematics/Neuron-Synapse-Version7-Schematic.asc`](hard
 ### PCB Design
 
 ![PCB V2](hardware/pcb/PCB-Neuron-V2.png)
+
+Jonathon Fleming designed the board in Altium. Andy Neidhart made a later fix in KiCad, so the current board files are in KiCad format. The earlier Altium files are in [`hardware/pcb/archive`](hardware/pcb/archive).
 
 KiCad project: [`hardware/pcb/PCB-Neuron-V2-Kicad-Project.kicad_pro`](hardware/pcb/PCB-Neuron-V2-Kicad-Project.kicad_pro)
 
